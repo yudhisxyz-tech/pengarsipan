@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS arsip;
+
+CREATE TABLE arsip (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    judul VARCHAR(255) NOT NULL,
+    tanggal DATE NOT NULL,
+    file VARCHAR(255) NOT NULL
+);
